@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nasrullah Babar Mufti</h1>
+<h1 align="center">Hi, I'm Nasrullah Babar Mufti 👋</h1>
 <h4 align="center">Computer Science @ University of Illinois Chicago (Class of 2029) | Machine Learning Researcher | Linear & Quadratic Programming Researcher | Seeking SWE Internships in Applied ML</h4>
 
 ---
