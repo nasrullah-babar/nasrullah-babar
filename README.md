@@ -36,11 +36,11 @@ Looking ahead, I am working toward a career as an AI or Machine Learning Enginee
 ### 🚀 Featured Projects (Table of Contents)
 Click any project below to view its full documentation, architecture, and demos:
 
-* **[Project Delphi (AI Prophet Predictor)](https://github.com/nasrullah-babar/ai-prophet-predictor):** A prediction market forecasting agent using forensic text extraction and mathematical guardrails, built for Prophet Hacks '26.
 * **[Environmental Waste Classification Model](https://github.com/nasrullah-babar/Trash-Detection-Model-On-YoloV8):** A real-time trash detection computer vision model built with YOLOv8 and trained on the TACO dataset for smart bin integration.
+* **[Zombie Survival FPS](https://github.com/nasrullah-babar/Zombie-FPS-Unreal-Engine-5):** A first-person 3D zombie survival shooter built from scratch in Unreal Engine 5 using C++.
 * **[VolunGo](https://github.com/nasrullah-babar/VolunGo-Public-Release):** A full-stack MERN and Google Maps API web platform connecting volunteers with nearby NGO opportunities.
 * **[KartWise.AI](https://github.com/nasrullah-babar/KartWise.AI):** An AI-powered shopping kit assistant built with React.js, Node.js, and intelligent web scraping during SparkHacks '26.
-* **[Zombie Survival FPS](https://github.com/nasrullah-babar/Zombie-FPS-Unreal-Engine-5):** A first-person 3D zombie survival shooter built from scratch in Unreal Engine 5 using C++.
+* **[Project Delphi (AI Prophet Predictor)](https://github.com/nasrullah-babar/ai-prophet-predictor):** A prediction market forecasting agent using forensic text extraction and mathematical guardrails, built for Prophet Hacks '26.
 * **[Urban Apparel](https://github.com/nasrullah-babar/Urban-Apparel):** A responsive e-commerce clothing storefront built with HTML, CSS, and interactive UI components.
 
 ---
